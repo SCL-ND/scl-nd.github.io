@@ -889,6 +889,13 @@
     ],
     "conference": [
         {
+            "authors": "Xueyang Li, Naihao Xu, Gelei Xu, Ching-Hao Chiu, Kun Huang, Danny Z Chen, Yiyu Shi",
+            "title": "Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees",
+            "venue": "AAAI Conference on Artificial Intelligence",
+            "year": 2026,
+            "notes": "acceptance rate 13.2%"
+        },
+        {
             "authors": "Xueyang Li, Mingze Jiang, Gelei Xu, Jun Xia, Ching-Hao Chiu, Mengzhao Jia, Danny Z. Chen, Yiyu Shi",
             "title": "CRC-Router: Risk-Constrained Routing for Medical Agentic AI Systems",
             "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
