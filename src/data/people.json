@@ -16,13 +16,6 @@
                 "research_interest": "Fairness in Healthcare"
             },
             {
-                "name": "Zixuan Pan",
-                "image": "images/zixuanpan.png",
-                "homepage": "https://zx-pan.github.io/",
-                "admission_year": "2022",
-                "research_interest": "Deep Learning for Medical Applications and Self-supervised Learning"
-            },
-            {
                 "name": "Yifan Qin",
                 "image": "images/yifanqin.png",
                 "homepage": "https://yifanqin-nd.github.io/",
@@ -159,6 +152,11 @@
             {
                 "title": "Ph.D.",
                 "people": [
+                    {
+                        "name": "Zixuan Pan",
+                        "degree_info": "Ph.D. 2026",
+                        "first_job": "Canva"
+                    },
                     {
                         "name": "Dewen Zeng",
                         "degree_info": "Ph.D. 2025",
