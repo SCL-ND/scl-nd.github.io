@@ -83,6 +83,12 @@
     ],
     "journal": [
         {
+            "authors": "Amir Nassereldine, Dancheng Liu, Chenhui Xu, Ruiyang Qin, Yiyu Shi, Jinjun Xiong",
+            "title": "PI-Whisper: Designing an Adaptive and Incremental Automatic Speech Recognition System for Edge Devices",
+            "venue": "IEEE Internet of Things Journal",
+            "year": 2027
+        },
+        {
             "authors": "Gelei Xu, Yuying Duan, Jun Xia, Ruining Deng, Wei Jin, Yiyu Shi",
             "title": "Patient-Conditioned Adaptive Offsets for Reliable Diagnosis across Subgroups",
             "venue": "IEEE Transactions on Medical Imaging",
