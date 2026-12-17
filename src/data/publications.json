@@ -895,10 +895,24 @@
     ],
     "conference": [
         {
+            "authors": "Jiahao Zheng, Xianling Mu, Naihao Xu, Ningxin Kong, Ruiyang Qin, Zhi Zheng, Xiaobo Sharon Hu, Yiyu Shi",
+            "title": "One Token Owns the Calibration Hessian: Why Layer-wise Quantization Can Silently Break Instruction Following",
+            "venue": "International Conference on Learning Representations (ICLR)",
+            "year": 2027,
+            "notes": "acceptance rate 24%"
+        },
+        {
+            "authors": "Minghao Guo, Qingyue Jiao, Zeru Shi, Yihao Quan, Boxuan Zhang, Danrui Li, Liwei Che, Wujiang Xu, Shilong Liu, Zirui Liu, Mubbasir Kapadia, Vladimir Pavlovic, Jiang Liu, Mengdi Wang, Yiyu Shi, Dimitris N. Metaxas, Ruixiang Tang",
+            "title": "MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory",
+            "venue": "International Conference on Learning Representations (ICLR)",
+            "year": 2027,
+            "notes": "acceptance rate 24%"
+        },
+        {
             "authors": "Xueyang Li, Naihao Xu, Gelei Xu, Ching-Hao Chiu, Kun Huang, Danny Z Chen, Yiyu Shi",
             "title": "Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees",
             "venue": "AAAI Conference on Artificial Intelligence",
-            "year": 2026,
+            "year": 2027,
             "notes": "acceptance rate 13.2%"
         },
         {
