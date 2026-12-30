@@ -83,6 +83,12 @@
     ],
     "journal": [
         {
+            "authors": "Mark J. Seidman, Malaz A. Boustani; Edmond Ramly,  Richard J. Holden, Melissa M. Pangelinan, Andrew A. Gonzalez, Hyesun Chung, Alicia Hyunjin Lee, Nick Stewart, Fereshtehossadat Shojaei, Fatemehalsadat Shojaei, Diana Summanwar, Zhi Zheng, Zina Ben-Miled, Yiyu Shi",
+            "title": "The Agile Stage Model: A Minimally Viable Framework for Developing and Governing Digital Therapeutics, Including Agentic Artificial Intelligence Systems",
+            "venue": "JMIR Formative Research",
+            "year": 2027
+        },
+        {
             "authors": "Amir Nassereldine, Dancheng Liu, Chenhui Xu, Ruiyang Qin, Yiyu Shi, Jinjun Xiong",
             "title": "PI-Whisper: Designing an Adaptive and Incremental Automatic Speech Recognition System for Edge Devices",
             "venue": "IEEE Internet of Things Journal",
